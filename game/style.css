@@ -1,0 +1,46 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b1622;
+  color: #eaf4ff;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+}
+#stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 10px;
+  box-sizing: border-box;
+}
+#game {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #12314a;
+  border: 3px solid #2e5f86;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+}
+#touchbar {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+#touchbar button {
+  flex: 1;
+  padding: 10px 0;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #eaf4ff;
+  background: #174a73;
+  border: 2px solid #3f83b8;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#touchbar button:active { background: #2b6ea6; }
+#hint {
+  text-align: center;
+  font-size: 14px;
+  color: #9fc6e8;
+  margin: 8px 0 0;
+}
